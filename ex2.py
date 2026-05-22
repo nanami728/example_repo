@@ -1,3 +1,4 @@
 
 print("hello world")
-print("Nanami") 
+print("Nanami")
+print("Insert")
